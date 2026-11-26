@@ -1,0 +1,222 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0A0612;
+    color: #F2F0F7;
+}
+
+header {
+    position: relative;
+    background-color: #160B25;
+    text-align: center;
+    padding: 35px 20px;
+    border-bottom: 3px solid #B000FF;
+}
+
+.logo {
+    position: absolute;
+    top: 5px;
+    left: 15px;
+    width: 210px;
+    height: 150px;
+    object-fit: contain;
+}
+
+header h1 {
+    color: #D000FF;
+    font-size: 40px;
+    letter-spacing: 4px;
+    text-shadow: 0 0 10px #B000FF;
+}
+
+header p {
+    color: #49CFFF;
+    margin-top: 10px;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+.titulo-secao {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.titulo-secao h2 {
+    color: #C34DFF;
+    margin-bottom: 8px;
+}
+
+.titulo-secao p {
+    color: #BDB4CC;
+}
+
+button {
+    background-color: #B000FF;
+    color: #FFFFFF;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #8700C7;
+}
+
+.listar-jogos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+#mensagemVazia {
+    color: #BDB4CC;
+    padding: 20px 0;
+}
+
+.card-jogo {
+    background-color: #1C1230;
+    border: 1px solid #512A78;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 12px #090314;
+}
+
+.capa {
+    width: 100%;
+    height: 180px;
+    background-color: #160B25;
+    overflow: hidden;
+}
+
+.capa img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.info-jogo {
+    padding: 18px;
+}
+
+.info-jogo h3 {
+    color: #49CFFF;
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+.info-jogo p {
+    color: #E0D9EA;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.preco {
+    display: block;
+    color: #E000FF;
+    font-size: 19px;
+    margin-top: 15px;
+}
+
+dialog {
+    background-color: #1C1230;
+    color: #FFFFFF;
+    border: 2px solid #B000FF;
+    border-radius: 10px;
+    padding: 25px;
+    width: 90%;
+    max-width: 450px;
+    margin: auto;
+}
+
+dialog::backdrop {
+    background-color: rgba(5, 2, 15, 0.85);
+}
+
+dialog h2 {
+    color: #49CFFF;
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+form label {
+    color: #E0D9EA;
+}
+
+form input {
+    padding: 10px;
+    border: 1px solid #512A78;
+    border-radius: 5px;
+    background-color: #0A0612;
+    color: #FFFFFF;
+    outline: none;
+}
+
+form input:focus {
+    border-color: #49CFFF;
+}
+
+.acoes {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.cancelar {
+    background-color: #512A78;
+    color: #FFFFFF;
+}
+
+.cancelar:hover {
+    background-color: #382052;
+}
+
+.acoes-card {
+    display: flex;
+    gap: 8px;
+    margin-top: 14px;
+}
+
+.acoes-card button {
+    flex: 1;
+    padding: 8px 10px;
+    font-size: 13px;
+}
+
+button.btn-editar {
+    background-color: #168FD0;
+    color: #FFFFFF;
+}
+
+button.btn-editar:hover {
+    background-color: #0872AA;
+}
+
+button.btn-excluir {
+    background-color: #D92365;
+    color: #FFFFFF;
+}
+
+button.btn-excluir:hover {
+    background-color: #AA164C;
+}
